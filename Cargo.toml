@@ -1,0 +1,6 @@
+[package]
+name = "longestline-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Find the longest line in a UTF-8 text file"
